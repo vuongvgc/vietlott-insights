@@ -1,5 +1,119 @@
 [
   {
+    "drawId": "01430",
+    "drawDate": "2026-11-28",
+    "actual": [
+      4,
+      27,
+      37,
+      39,
+      42,
+      49
+    ],
+    "actualBonus": 23,
+    "suggestions": {
+      "hot": {
+        "numbers": [
+          1,
+          5,
+          7,
+          8,
+          18,
+          39
+        ]
+      },
+      "cold": {
+        "numbers": [
+          4,
+          8,
+          11,
+          15,
+          32,
+          48
+        ]
+      },
+      "balanced": {
+        "numbers": [
+          7,
+          8,
+          15,
+          18,
+          32,
+          48
+        ]
+      },
+      "cooccurrence": {
+        "numbers": [
+          12,
+          22,
+          28,
+          33,
+          40,
+          44
+        ]
+      },
+      "unpopular": {
+        "numbers": [
+          32,
+          34,
+          36,
+          38,
+          40,
+          42
+        ]
+      },
+      "random": {
+        "numbers": [
+          5,
+          6,
+          8,
+          20,
+          24,
+          39
+        ],
+        "seed": "01430"
+      }
+    },
+    "results": {
+      "hot": {
+        "matched": 1,
+        "matchedBonus": false,
+        "prizeTier": null,
+        "tierLabel": ""
+      },
+      "cold": {
+        "matched": 1,
+        "matchedBonus": false,
+        "prizeTier": null,
+        "tierLabel": ""
+      },
+      "balanced": {
+        "matched": 0,
+        "matchedBonus": false,
+        "prizeTier": null,
+        "tierLabel": ""
+      },
+      "cooccurrence": {
+        "matched": 0,
+        "matchedBonus": false,
+        "prizeTier": null,
+        "tierLabel": ""
+      },
+      "unpopular": {
+        "matched": 1,
+        "matchedBonus": false,
+        "prizeTier": null,
+        "tierLabel": ""
+      },
+      "random": {
+        "matched": 1,
+        "matchedBonus": false,
+        "prizeTier": null,
+        "tierLabel": ""
+      }
+    }
+  },
+  {
     "drawId": "01429",
     "drawDate": "2026-11-26",
     "actual": [
@@ -11279,120 +11393,6 @@
       },
       "random": {
         "matched": 0,
-        "matchedBonus": false,
-        "prizeTier": null,
-        "tierLabel": ""
-      }
-    }
-  },
-  {
-    "drawId": "01330",
-    "drawDate": "2026-04-09",
-    "actual": [
-      16,
-      18,
-      22,
-      29,
-      41,
-      53
-    ],
-    "actualBonus": 38,
-    "suggestions": {
-      "hot": {
-        "numbers": [
-          7,
-          13,
-          16,
-          22,
-          30,
-          43
-        ]
-      },
-      "cold": {
-        "numbers": [
-          2,
-          11,
-          20,
-          24,
-          37,
-          49
-        ]
-      },
-      "balanced": {
-        "numbers": [
-          16,
-          20,
-          22,
-          24,
-          30,
-          37
-        ]
-      },
-      "cooccurrence": {
-        "numbers": [
-          22,
-          38,
-          42,
-          47,
-          51,
-          55
-        ]
-      },
-      "unpopular": {
-        "numbers": [
-          32,
-          34,
-          36,
-          38,
-          40,
-          42
-        ]
-      },
-      "random": {
-        "numbers": [
-          5,
-          18,
-          27,
-          35,
-          40,
-          44
-        ],
-        "seed": "01330"
-      }
-    },
-    "results": {
-      "hot": {
-        "matched": 2,
-        "matchedBonus": false,
-        "prizeTier": null,
-        "tierLabel": ""
-      },
-      "cold": {
-        "matched": 0,
-        "matchedBonus": false,
-        "prizeTier": null,
-        "tierLabel": ""
-      },
-      "balanced": {
-        "matched": 2,
-        "matchedBonus": false,
-        "prizeTier": null,
-        "tierLabel": ""
-      },
-      "cooccurrence": {
-        "matched": 1,
-        "matchedBonus": true,
-        "prizeTier": null,
-        "tierLabel": ""
-      },
-      "unpopular": {
-        "matched": 0,
-        "matchedBonus": true,
-        "prizeTier": null,
-        "tierLabel": ""
-      },
-      "random": {
-        "matched": 1,
         "matchedBonus": false,
         "prizeTier": null,
         "tierLabel": ""
